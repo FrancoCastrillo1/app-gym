@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.venv/
+__pycache__/
+*.pyc
+.env
+gym.db
+.vercel
+.claude/
+*.db-journal

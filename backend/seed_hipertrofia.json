@@ -1,0 +1,1460 @@
+{
+  "version": 2,
+  "notas": "Seed de hipertrofia. Ver el documento de investigación para fuentes y criterios.",
+  "principios": {
+    "rir": "0-3",
+    "progresion": "doble progresión: subir 2,5-5% al completar todas las series en el tope del rango",
+    "conteo_series": "1 músculo principal, 0,5 secundarios"
+  },
+  "slots": {
+    "PECHO_HOR": {
+      "opciones": [
+        "EJ01",
+        "EJ02",
+        "EJ03",
+        "EJ04",
+        "EJ05"
+      ]
+    },
+    "PECHO_INC": {
+      "opciones": [
+        "EJ06",
+        "EJ07",
+        "EJ08"
+      ]
+    },
+    "PECHO_AISL": {
+      "opciones": [
+        "EJ09",
+        "EJ10",
+        "EJ11"
+      ]
+    },
+    "ESP_VERT": {
+      "opciones": [
+        "EJ12",
+        "EJ13",
+        "EJ14",
+        "EJ15"
+      ]
+    },
+    "ESP_REMO": {
+      "opciones": [
+        "EJ16",
+        "EJ17",
+        "EJ18",
+        "EJ19",
+        "EJ20"
+      ]
+    },
+    "HOMBRO_PRESS": {
+      "opciones": [
+        "EJ21",
+        "EJ22",
+        "EJ23",
+        "EJ24"
+      ]
+    },
+    "HOMBRO_LAT": {
+      "opciones": [
+        "EJ25",
+        "EJ26",
+        "EJ27",
+        "EJ28"
+      ]
+    },
+    "HOMBRO_POST": {
+      "opciones": [
+        "EJ29",
+        "EJ30",
+        "EJ31"
+      ]
+    },
+    "BIC_AISL": {
+      "opciones": [
+        "EJ32",
+        "EJ33",
+        "EJ34",
+        "EJ35",
+        "EJ36",
+        "EJ37"
+      ]
+    },
+    "TRI_AISL": {
+      "opciones": [
+        "EJ38",
+        "EJ39",
+        "EJ40",
+        "EJ41",
+        "EJ42"
+      ]
+    },
+    "CUAD_COMP": {
+      "opciones": [
+        "EJ43",
+        "EJ44",
+        "EJ45"
+      ]
+    },
+    "CUAD_MAQ": {
+      "opciones": [
+        "EJ46",
+        "EJ47",
+        "EJ48"
+      ]
+    },
+    "CUAD_UNI": {
+      "opciones": [
+        "EJ49",
+        "EJ50"
+      ]
+    },
+    "CUAD_AISL": {
+      "opciones": [
+        "EJ51"
+      ]
+    },
+    "ISQ_BISAGRA": {
+      "opciones": [
+        "EJ52",
+        "EJ53",
+        "EJ54"
+      ]
+    },
+    "ISQ_CURL": {
+      "opciones": [
+        "EJ55",
+        "EJ56"
+      ]
+    },
+    "GLUTEO": {
+      "opciones": [
+        "EJ57",
+        "EJ58"
+      ]
+    },
+    "GEMELO": {
+      "opciones": [
+        "EJ59",
+        "EJ60"
+      ]
+    },
+    "CORE": {
+      "opciones": [
+        "EJ61",
+        "EJ62"
+      ]
+    }
+  },
+  "ejercicios": [
+    {
+      "id": "EJ01",
+      "nombre": "Press de banca con barra",
+      "slot": "PECHO_HOR",
+      "musculo_principal": "Pecho",
+      "equipo": "Barra",
+      "recomendado": true,
+      "rank_popular_strengthlog": 1
+    },
+    {
+      "id": "EJ02",
+      "nombre": "Press de banca con mancuernas",
+      "slot": "PECHO_HOR",
+      "musculo_principal": "Pecho",
+      "equipo": "Mancuernas",
+      "recomendado": true,
+      "rank_popular_strengthlog": 24
+    },
+    {
+      "id": "EJ03",
+      "nombre": "Press en máquina (chest press)",
+      "slot": "PECHO_HOR",
+      "musculo_principal": "Pecho",
+      "equipo": "Máquina",
+      "recomendado": true,
+      "rank_popular_strengthlog": null
+    },
+    {
+      "id": "EJ04",
+      "nombre": "Fondos en paralelas",
+      "slot": "PECHO_HOR",
+      "musculo_principal": "Pecho inferior y tríceps",
+      "equipo": "Peso corporal",
+      "recomendado": false,
+      "rank_popular_strengthlog": null
+    },
+    {
+      "id": "EJ05",
+      "nombre": "Flexiones de brazos",
+      "slot": "PECHO_HOR",
+      "musculo_principal": "Pecho",
+      "equipo": "Peso corporal",
+      "recomendado": false,
+      "rank_popular_strengthlog": null
+    },
+    {
+      "id": "EJ06",
+      "nombre": "Press inclinado con mancuernas",
+      "slot": "PECHO_INC",
+      "musculo_principal": "Pecho superior",
+      "equipo": "Mancuernas",
+      "recomendado": true,
+      "rank_popular_strengthlog": 12
+    },
+    {
+      "id": "EJ07",
+      "nombre": "Press inclinado con barra",
+      "slot": "PECHO_INC",
+      "musculo_principal": "Pecho superior",
+      "equipo": "Barra",
+      "recomendado": true,
+      "rank_popular_strengthlog": null
+    },
+    {
+      "id": "EJ08",
+      "nombre": "Press inclinado en Smith o máquina",
+      "slot": "PECHO_INC",
+      "musculo_principal": "Pecho superior",
+      "equipo": "Máquina",
+      "recomendado": false,
+      "rank_popular_strengthlog": null
+    },
+    {
+      "id": "EJ09",
+      "nombre": "Aperturas en polea (cruce)",
+      "slot": "PECHO_AISL",
+      "musculo_principal": "Pecho",
+      "equipo": "Polea",
+      "recomendado": true,
+      "rank_popular_strengthlog": 23
+    },
+    {
+      "id": "EJ10",
+      "nombre": "Aperturas con mancuernas",
+      "slot": "PECHO_AISL",
+      "musculo_principal": "Pecho",
+      "equipo": "Mancuernas",
+      "recomendado": false,
+      "rank_popular_strengthlog": null
+    },
+    {
+      "id": "EJ11",
+      "nombre": "Pec deck (contractor)",
+      "slot": "PECHO_AISL",
+      "musculo_principal": "Pecho",
+      "equipo": "Máquina",
+      "recomendado": true,
+      "rank_popular_strengthlog": null
+    },
+    {
+      "id": "EJ12",
+      "nombre": "Jalón al pecho",
+      "slot": "ESP_VERT",
+      "musculo_principal": "Dorsal",
+      "equipo": "Polea",
+      "recomendado": true,
+      "rank_popular_strengthlog": 4
+    },
+    {
+      "id": "EJ13",
+      "nombre": "Dominadas",
+      "slot": "ESP_VERT",
+      "musculo_principal": "Dorsal",
+      "equipo": "Peso corporal",
+      "recomendado": true,
+      "rank_popular_strengthlog": 14
+    },
+    {
+      "id": "EJ14",
+      "nombre": "Jalón con agarre neutro o a una mano",
+      "slot": "ESP_VERT",
+      "musculo_principal": "Dorsal",
+      "equipo": "Polea",
+      "recomendado": false,
+      "rank_popular_strengthlog": null
+    },
+    {
+      "id": "EJ15",
+      "nombre": "Pullover en polea",
+      "slot": "ESP_VERT",
+      "musculo_principal": "Dorsal",
+      "equipo": "Polea",
+      "recomendado": false,
+      "rank_popular_strengthlog": null
+    },
+    {
+      "id": "EJ16",
+      "nombre": "Remo con barra",
+      "slot": "ESP_REMO",
+      "musculo_principal": "Espalda media y dorsal",
+      "equipo": "Barra",
+      "recomendado": true,
+      "rank_popular_strengthlog": 6
+    },
+    {
+      "id": "EJ17",
+      "nombre": "Remo sentado en polea",
+      "slot": "ESP_REMO",
+      "musculo_principal": "Espalda media",
+      "equipo": "Polea",
+      "recomendado": true,
+      "rank_popular_strengthlog": 15
+    },
+    {
+      "id": "EJ18",
+      "nombre": "Remo con mancuerna a una mano",
+      "slot": "ESP_REMO",
+      "musculo_principal": "Dorsal y espalda media",
+      "equipo": "Mancuernas",
+      "recomendado": true,
+      "rank_popular_strengthlog": 18
+    },
+    {
+      "id": "EJ19",
+      "nombre": "Remo con apoyo en pecho (máquina o banco)",
+      "slot": "ESP_REMO",
+      "musculo_principal": "Espalda media",
+      "equipo": "Máquina",
+      "recomendado": true,
+      "rank_popular_strengthlog": null
+    },
+    {
+      "id": "EJ20",
+      "nombre": "Remo en T",
+      "slot": "ESP_REMO",
+      "musculo_principal": "Espalda media",
+      "equipo": "Barra",
+      "recomendado": false,
+      "rank_popular_strengthlog": null
+    },
+    {
+      "id": "EJ21",
+      "nombre": "Press militar con barra de pie",
+      "slot": "HOMBRO_PRESS",
+      "musculo_principal": "Deltoides anterior",
+      "equipo": "Barra",
+      "recomendado": true,
+      "rank_popular_strengthlog": 5
+    },
+    {
+      "id": "EJ22",
+      "nombre": "Press militar con mancuernas sentado",
+      "slot": "HOMBRO_PRESS",
+      "musculo_principal": "Deltoides anterior",
+      "equipo": "Mancuernas",
+      "recomendado": true,
+      "rank_popular_strengthlog": 19
+    },
+    {
+      "id": "EJ23",
+      "nombre": "Press de hombros en máquina",
+      "slot": "HOMBRO_PRESS",
+      "musculo_principal": "Deltoides anterior",
+      "equipo": "Máquina",
+      "recomendado": false,
+      "rank_popular_strengthlog": null
+    },
+    {
+      "id": "EJ24",
+      "nombre": "Press Arnold",
+      "slot": "HOMBRO_PRESS",
+      "musculo_principal": "Deltoides anterior",
+      "equipo": "Mancuernas",
+      "recomendado": false,
+      "rank_popular_strengthlog": null
+    },
+    {
+      "id": "EJ25",
+      "nombre": "Elevaciones laterales con mancuerna",
+      "slot": "HOMBRO_LAT",
+      "musculo_principal": "Deltoides lateral",
+      "equipo": "Mancuernas",
+      "recomendado": true,
+      "rank_popular_strengthlog": 7
+    },
+    {
+      "id": "EJ26",
+      "nombre": "Elevaciones laterales en polea",
+      "slot": "HOMBRO_LAT",
+      "musculo_principal": "Deltoides lateral",
+      "equipo": "Polea",
+      "recomendado": true,
+      "rank_popular_strengthlog": null
+    },
+    {
+      "id": "EJ27",
+      "nombre": "Elevaciones laterales en máquina",
+      "slot": "HOMBRO_LAT",
+      "musculo_principal": "Deltoides lateral",
+      "equipo": "Máquina",
+      "recomendado": false,
+      "rank_popular_strengthlog": null
+    },
+    {
+      "id": "EJ28",
+      "nombre": "Remo al mentón con agarre abierto",
+      "slot": "HOMBRO_LAT",
+      "musculo_principal": "Deltoides lateral",
+      "equipo": "Barra",
+      "recomendado": false,
+      "rank_popular_strengthlog": null
+    },
+    {
+      "id": "EJ29",
+      "nombre": "Face pull",
+      "slot": "HOMBRO_POST",
+      "musculo_principal": "Deltoides posterior",
+      "equipo": "Polea",
+      "recomendado": true,
+      "rank_popular_strengthlog": 25
+    },
+    {
+      "id": "EJ30",
+      "nombre": "Pájaros con mancuernas",
+      "slot": "HOMBRO_POST",
+      "musculo_principal": "Deltoides posterior",
+      "equipo": "Mancuernas",
+      "recomendado": false,
+      "rank_popular_strengthlog": null
+    },
+    {
+      "id": "EJ31",
+      "nombre": "Pec deck invertido",
+      "slot": "HOMBRO_POST",
+      "musculo_principal": "Deltoides posterior",
+      "equipo": "Máquina",
+      "recomendado": true,
+      "rank_popular_strengthlog": null
+    },
+    {
+      "id": "EJ32",
+      "nombre": "Curl con barra",
+      "slot": "BIC_AISL",
+      "musculo_principal": "Bíceps",
+      "equipo": "Barra",
+      "recomendado": true,
+      "rank_popular_strengthlog": 10
+    },
+    {
+      "id": "EJ33",
+      "nombre": "Curl con mancuernas",
+      "slot": "BIC_AISL",
+      "musculo_principal": "Bíceps",
+      "equipo": "Mancuernas",
+      "recomendado": false,
+      "rank_popular_strengthlog": 13
+    },
+    {
+      "id": "EJ34",
+      "nombre": "Curl martillo",
+      "slot": "BIC_AISL",
+      "musculo_principal": "Braquial y braquiorradial",
+      "equipo": "Mancuernas",
+      "recomendado": false,
+      "rank_popular_strengthlog": 22
+    },
+    {
+      "id": "EJ35",
+      "nombre": "Curl inclinado con mancuernas",
+      "slot": "BIC_AISL",
+      "musculo_principal": "Bíceps",
+      "equipo": "Mancuernas",
+      "recomendado": true,
+      "rank_popular_strengthlog": null
+    },
+    {
+      "id": "EJ36",
+      "nombre": "Curl predicador (Scott)",
+      "slot": "BIC_AISL",
+      "musculo_principal": "Bíceps",
+      "equipo": "Máquina o barra Z",
+      "recomendado": true,
+      "rank_popular_strengthlog": null
+    },
+    {
+      "id": "EJ37",
+      "nombre": "Curl en polea",
+      "slot": "BIC_AISL",
+      "musculo_principal": "Bíceps",
+      "equipo": "Polea",
+      "recomendado": false,
+      "rank_popular_strengthlog": null
+    },
+    {
+      "id": "EJ38",
+      "nombre": "Extensión de tríceps sobre la cabeza en polea",
+      "slot": "TRI_AISL",
+      "musculo_principal": "Tríceps (cabeza larga)",
+      "equipo": "Polea",
+      "recomendado": true,
+      "rank_popular_strengthlog": null
+    },
+    {
+      "id": "EJ39",
+      "nombre": "Extensión de tríceps en polea (cuerda)",
+      "slot": "TRI_AISL",
+      "musculo_principal": "Tríceps",
+      "equipo": "Polea",
+      "recomendado": true,
+      "rank_popular_strengthlog": 16
+    },
+    {
+      "id": "EJ40",
+      "nombre": "Extensión de tríceps en polea (barra)",
+      "slot": "TRI_AISL",
+      "musculo_principal": "Tríceps",
+      "equipo": "Polea",
+      "recomendado": false,
+      "rank_popular_strengthlog": 11
+    },
+    {
+      "id": "EJ41",
+      "nombre": "Press francés con barra Z",
+      "slot": "TRI_AISL",
+      "musculo_principal": "Tríceps",
+      "equipo": "Barra",
+      "recomendado": true,
+      "rank_popular_strengthlog": null
+    },
+    {
+      "id": "EJ42",
+      "nombre": "Extensión de tríceps con mancuerna sobre la cabeza",
+      "slot": "TRI_AISL",
+      "musculo_principal": "Tríceps (cabeza larga)",
+      "equipo": "Mancuernas",
+      "recomendado": false,
+      "rank_popular_strengthlog": null
+    },
+    {
+      "id": "EJ43",
+      "nombre": "Sentadilla con barra",
+      "slot": "CUAD_COMP",
+      "musculo_principal": "Cuádriceps y glúteos",
+      "equipo": "Barra",
+      "recomendado": true,
+      "rank_popular_strengthlog": 2
+    },
+    {
+      "id": "EJ44",
+      "nombre": "Sentadilla frontal",
+      "slot": "CUAD_COMP",
+      "musculo_principal": "Cuádriceps",
+      "equipo": "Barra",
+      "recomendado": false,
+      "rank_popular_strengthlog": null
+    },
+    {
+      "id": "EJ45",
+      "nombre": "Sentadilla en Smith",
+      "slot": "CUAD_COMP",
+      "musculo_principal": "Cuádriceps y glúteos",
+      "equipo": "Máquina",
+      "recomendado": false,
+      "rank_popular_strengthlog": null
+    },
+    {
+      "id": "EJ46",
+      "nombre": "Prensa de piernas",
+      "slot": "CUAD_MAQ",
+      "musculo_principal": "Cuádriceps",
+      "equipo": "Máquina",
+      "recomendado": true,
+      "rank_popular_strengthlog": 9
+    },
+    {
+      "id": "EJ47",
+      "nombre": "Sentadilla hack",
+      "slot": "CUAD_MAQ",
+      "musculo_principal": "Cuádriceps",
+      "equipo": "Máquina",
+      "recomendado": true,
+      "rank_popular_strengthlog": null
+    },
+    {
+      "id": "EJ48",
+      "nombre": "Sentadilla péndulo",
+      "slot": "CUAD_MAQ",
+      "musculo_principal": "Cuádriceps",
+      "equipo": "Máquina",
+      "recomendado": false,
+      "rank_popular_strengthlog": null
+    },
+    {
+      "id": "EJ49",
+      "nombre": "Sentadilla búlgara",
+      "slot": "CUAD_UNI",
+      "musculo_principal": "Cuádriceps y glúteos",
+      "equipo": "Mancuernas",
+      "recomendado": true,
+      "rank_popular_strengthlog": null
+    },
+    {
+      "id": "EJ50",
+      "nombre": "Zancadas caminando",
+      "slot": "CUAD_UNI",
+      "musculo_principal": "Cuádriceps y glúteos",
+      "equipo": "Mancuernas",
+      "recomendado": false,
+      "rank_popular_strengthlog": null
+    },
+    {
+      "id": "EJ51",
+      "nombre": "Extensión de cuádriceps",
+      "slot": "CUAD_AISL",
+      "musculo_principal": "Cuádriceps",
+      "equipo": "Máquina",
+      "recomendado": true,
+      "rank_popular_strengthlog": 8
+    },
+    {
+      "id": "EJ52",
+      "nombre": "Peso muerto rumano",
+      "slot": "ISQ_BISAGRA",
+      "musculo_principal": "Isquios y glúteos",
+      "equipo": "Barra",
+      "recomendado": true,
+      "rank_popular_strengthlog": 20
+    },
+    {
+      "id": "EJ53",
+      "nombre": "Peso muerto convencional",
+      "slot": "ISQ_BISAGRA",
+      "musculo_principal": "Cadena posterior",
+      "equipo": "Barra",
+      "recomendado": false,
+      "rank_popular_strengthlog": 3
+    },
+    {
+      "id": "EJ54",
+      "nombre": "Hiperextensión a 45°",
+      "slot": "ISQ_BISAGRA",
+      "musculo_principal": "Isquios y glúteos",
+      "equipo": "Banco",
+      "recomendado": false,
+      "rank_popular_strengthlog": null
+    },
+    {
+      "id": "EJ55",
+      "nombre": "Curl femoral sentado",
+      "slot": "ISQ_CURL",
+      "musculo_principal": "Isquiotibiales",
+      "equipo": "Máquina",
+      "recomendado": true,
+      "rank_popular_strengthlog": 21
+    },
+    {
+      "id": "EJ56",
+      "nombre": "Curl femoral acostado",
+      "slot": "ISQ_CURL",
+      "musculo_principal": "Isquiotibiales",
+      "equipo": "Máquina",
+      "recomendado": true,
+      "rank_popular_strengthlog": 17
+    },
+    {
+      "id": "EJ57",
+      "nombre": "Hip thrust con barra",
+      "slot": "GLUTEO",
+      "musculo_principal": "Glúteos",
+      "equipo": "Barra",
+      "recomendado": true,
+      "rank_popular_strengthlog": null
+    },
+    {
+      "id": "EJ58",
+      "nombre": "Abducción de cadera en máquina",
+      "slot": "GLUTEO",
+      "musculo_principal": "Glúteo medio",
+      "equipo": "Máquina",
+      "recomendado": false,
+      "rank_popular_strengthlog": null
+    },
+    {
+      "id": "EJ59",
+      "nombre": "Elevación de talones de pie",
+      "slot": "GEMELO",
+      "musculo_principal": "Gemelos",
+      "equipo": "Máquina",
+      "recomendado": true,
+      "rank_popular_strengthlog": null
+    },
+    {
+      "id": "EJ60",
+      "nombre": "Elevación de talones en prensa",
+      "slot": "GEMELO",
+      "musculo_principal": "Gemelos",
+      "equipo": "Máquina",
+      "recomendado": true,
+      "rank_popular_strengthlog": null
+    },
+    {
+      "id": "EJ61",
+      "nombre": "Crunch en polea",
+      "slot": "CORE",
+      "musculo_principal": "Abdomen",
+      "equipo": "Polea",
+      "recomendado": true,
+      "rank_popular_strengthlog": null
+    },
+    {
+      "id": "EJ62",
+      "nombre": "Elevación de piernas colgado",
+      "slot": "CORE",
+      "musculo_principal": "Abdomen",
+      "equipo": "Peso corporal",
+      "recomendado": true,
+      "rank_popular_strengthlog": null
+    }
+  ],
+  "rutinas": {
+    "3_ppl": {
+      "nombre": "Empuje / Tirón / Pierna",
+      "dias_por_semana": 3,
+      "descripcion": "Cada músculo una vez por semana con más series por sesión (10-15 series semanales para los grupos grandes).",
+      "dias": [
+        {
+          "nombre": "Empuje",
+          "grupos": "Pecho · Hombro · Tríceps",
+          "items": [
+            {
+              "slot": "PECHO_HOR",
+              "ejercicio_defecto": "EJ01",
+              "series": 4,
+              "reps_min": 6,
+              "reps_max": 10,
+              "descanso_seg": 180
+            },
+            {
+              "slot": "PECHO_INC",
+              "ejercicio_defecto": "EJ06",
+              "series": 3,
+              "reps_min": 8,
+              "reps_max": 12,
+              "descanso_seg": 150
+            },
+            {
+              "slot": "HOMBRO_PRESS",
+              "ejercicio_defecto": "EJ22",
+              "series": 3,
+              "reps_min": 8,
+              "reps_max": 12,
+              "descanso_seg": 150
+            },
+            {
+              "slot": "PECHO_AISL",
+              "ejercicio_defecto": "EJ09",
+              "series": 3,
+              "reps_min": 10,
+              "reps_max": 15,
+              "descanso_seg": 90
+            },
+            {
+              "slot": "HOMBRO_LAT",
+              "ejercicio_defecto": "EJ25",
+              "series": 4,
+              "reps_min": 12,
+              "reps_max": 20,
+              "descanso_seg": 90
+            },
+            {
+              "slot": "TRI_AISL",
+              "ejercicio_defecto": "EJ38",
+              "series": 3,
+              "reps_min": 10,
+              "reps_max": 15,
+              "descanso_seg": 90
+            },
+            {
+              "slot": "TRI_AISL",
+              "ejercicio_defecto": "EJ39",
+              "series": 3,
+              "reps_min": 10,
+              "reps_max": 15,
+              "descanso_seg": 90
+            }
+          ]
+        },
+        {
+          "nombre": "Tirón",
+          "grupos": "Espalda · Bíceps · Hombro posterior",
+          "items": [
+            {
+              "slot": "ESP_VERT",
+              "ejercicio_defecto": "EJ12",
+              "series": 4,
+              "reps_min": 8,
+              "reps_max": 12,
+              "descanso_seg": 150
+            },
+            {
+              "slot": "ESP_REMO",
+              "ejercicio_defecto": "EJ16",
+              "series": 3,
+              "reps_min": 6,
+              "reps_max": 10,
+              "descanso_seg": 150
+            },
+            {
+              "slot": "ESP_REMO",
+              "ejercicio_defecto": "EJ17",
+              "series": 3,
+              "reps_min": 8,
+              "reps_max": 12,
+              "descanso_seg": 120
+            },
+            {
+              "slot": "ESP_VERT",
+              "ejercicio_defecto": "EJ15",
+              "series": 2,
+              "reps_min": 12,
+              "reps_max": 15,
+              "descanso_seg": 90
+            },
+            {
+              "slot": "HOMBRO_POST",
+              "ejercicio_defecto": "EJ29",
+              "series": 3,
+              "reps_min": 12,
+              "reps_max": 20,
+              "descanso_seg": 90
+            },
+            {
+              "slot": "BIC_AISL",
+              "ejercicio_defecto": "EJ35",
+              "series": 3,
+              "reps_min": 8,
+              "reps_max": 12,
+              "descanso_seg": 90
+            },
+            {
+              "slot": "BIC_AISL",
+              "ejercicio_defecto": "EJ34",
+              "series": 3,
+              "reps_min": 10,
+              "reps_max": 15,
+              "descanso_seg": 90
+            }
+          ]
+        },
+        {
+          "nombre": "Pierna",
+          "grupos": "Cuádriceps · Isquios · Gemelos · Abdomen",
+          "items": [
+            {
+              "slot": "CUAD_COMP",
+              "ejercicio_defecto": "EJ43",
+              "series": 4,
+              "reps_min": 6,
+              "reps_max": 10,
+              "descanso_seg": 180
+            },
+            {
+              "slot": "ISQ_BISAGRA",
+              "ejercicio_defecto": "EJ52",
+              "series": 3,
+              "reps_min": 6,
+              "reps_max": 10,
+              "descanso_seg": 180
+            },
+            {
+              "slot": "CUAD_MAQ",
+              "ejercicio_defecto": "EJ46",
+              "series": 3,
+              "reps_min": 8,
+              "reps_max": 12,
+              "descanso_seg": 150
+            },
+            {
+              "slot": "ISQ_CURL",
+              "ejercicio_defecto": "EJ55",
+              "series": 3,
+              "reps_min": 10,
+              "reps_max": 15,
+              "descanso_seg": 90
+            },
+            {
+              "slot": "CUAD_AISL",
+              "ejercicio_defecto": "EJ51",
+              "series": 3,
+              "reps_min": 10,
+              "reps_max": 15,
+              "descanso_seg": 90
+            },
+            {
+              "slot": "GEMELO",
+              "ejercicio_defecto": "EJ59",
+              "series": 4,
+              "reps_min": 8,
+              "reps_max": 12,
+              "descanso_seg": 90
+            },
+            {
+              "slot": "CORE",
+              "ejercicio_defecto": "EJ61",
+              "series": 3,
+              "reps_min": 10,
+              "reps_max": 15,
+              "descanso_seg": 60
+            }
+          ]
+        }
+      ]
+    },
+    "4_ppl_torso": {
+      "nombre": "Empuje / Tirón / Pierna + Torso",
+      "dias_por_semana": 4,
+      "descripcion": "Empuje, tirón y pierna, más un día de torso: pecho, espalda, hombros y brazos se entrenan 2 veces por semana.",
+      "dias": [
+        {
+          "nombre": "Empuje",
+          "grupos": "Pecho · Hombro · Tríceps",
+          "items": [
+            {
+              "slot": "PECHO_HOR",
+              "ejercicio_defecto": "EJ01",
+              "series": 3,
+              "reps_min": 6,
+              "reps_max": 10,
+              "descanso_seg": 180
+            },
+            {
+              "slot": "PECHO_INC",
+              "ejercicio_defecto": "EJ06",
+              "series": 3,
+              "reps_min": 8,
+              "reps_max": 12,
+              "descanso_seg": 150
+            },
+            {
+              "slot": "HOMBRO_PRESS",
+              "ejercicio_defecto": "EJ22",
+              "series": 3,
+              "reps_min": 8,
+              "reps_max": 12,
+              "descanso_seg": 150
+            },
+            {
+              "slot": "PECHO_AISL",
+              "ejercicio_defecto": "EJ09",
+              "series": 2,
+              "reps_min": 10,
+              "reps_max": 15,
+              "descanso_seg": 90
+            },
+            {
+              "slot": "HOMBRO_LAT",
+              "ejercicio_defecto": "EJ25",
+              "series": 3,
+              "reps_min": 12,
+              "reps_max": 20,
+              "descanso_seg": 90
+            },
+            {
+              "slot": "TRI_AISL",
+              "ejercicio_defecto": "EJ38",
+              "series": 3,
+              "reps_min": 10,
+              "reps_max": 15,
+              "descanso_seg": 90
+            },
+            {
+              "slot": "TRI_AISL",
+              "ejercicio_defecto": "EJ39",
+              "series": 2,
+              "reps_min": 10,
+              "reps_max": 15,
+              "descanso_seg": 90
+            }
+          ]
+        },
+        {
+          "nombre": "Tirón",
+          "grupos": "Espalda · Bíceps · Hombro posterior",
+          "items": [
+            {
+              "slot": "ESP_VERT",
+              "ejercicio_defecto": "EJ12",
+              "series": 3,
+              "reps_min": 8,
+              "reps_max": 12,
+              "descanso_seg": 150
+            },
+            {
+              "slot": "ESP_REMO",
+              "ejercicio_defecto": "EJ16",
+              "series": 3,
+              "reps_min": 6,
+              "reps_max": 10,
+              "descanso_seg": 150
+            },
+            {
+              "slot": "ESP_REMO",
+              "ejercicio_defecto": "EJ17",
+              "series": 3,
+              "reps_min": 8,
+              "reps_max": 12,
+              "descanso_seg": 120
+            },
+            {
+              "slot": "HOMBRO_POST",
+              "ejercicio_defecto": "EJ29",
+              "series": 3,
+              "reps_min": 12,
+              "reps_max": 20,
+              "descanso_seg": 90
+            },
+            {
+              "slot": "BIC_AISL",
+              "ejercicio_defecto": "EJ35",
+              "series": 3,
+              "reps_min": 8,
+              "reps_max": 12,
+              "descanso_seg": 90
+            },
+            {
+              "slot": "BIC_AISL",
+              "ejercicio_defecto": "EJ34",
+              "series": 2,
+              "reps_min": 10,
+              "reps_max": 15,
+              "descanso_seg": 90
+            }
+          ]
+        },
+        {
+          "nombre": "Pierna",
+          "grupos": "Cuádriceps · Isquios · Gemelos · Abdomen",
+          "items": [
+            {
+              "slot": "CUAD_COMP",
+              "ejercicio_defecto": "EJ43",
+              "series": 4,
+              "reps_min": 6,
+              "reps_max": 10,
+              "descanso_seg": 180
+            },
+            {
+              "slot": "ISQ_BISAGRA",
+              "ejercicio_defecto": "EJ52",
+              "series": 3,
+              "reps_min": 6,
+              "reps_max": 10,
+              "descanso_seg": 180
+            },
+            {
+              "slot": "CUAD_MAQ",
+              "ejercicio_defecto": "EJ46",
+              "series": 3,
+              "reps_min": 8,
+              "reps_max": 12,
+              "descanso_seg": 150
+            },
+            {
+              "slot": "ISQ_CURL",
+              "ejercicio_defecto": "EJ55",
+              "series": 3,
+              "reps_min": 10,
+              "reps_max": 15,
+              "descanso_seg": 90
+            },
+            {
+              "slot": "CUAD_AISL",
+              "ejercicio_defecto": "EJ51",
+              "series": 3,
+              "reps_min": 10,
+              "reps_max": 15,
+              "descanso_seg": 90
+            },
+            {
+              "slot": "GEMELO",
+              "ejercicio_defecto": "EJ59",
+              "series": 4,
+              "reps_min": 8,
+              "reps_max": 12,
+              "descanso_seg": 90
+            },
+            {
+              "slot": "CORE",
+              "ejercicio_defecto": "EJ61",
+              "series": 3,
+              "reps_min": 10,
+              "reps_max": 15,
+              "descanso_seg": 60
+            }
+          ]
+        },
+        {
+          "nombre": "Torso",
+          "grupos": "Pecho · Espalda · Hombro · Brazos",
+          "items": [
+            {
+              "slot": "PECHO_HOR",
+              "ejercicio_defecto": "EJ01",
+              "series": 3,
+              "reps_min": 6,
+              "reps_max": 10,
+              "descanso_seg": 180
+            },
+            {
+              "slot": "ESP_REMO",
+              "ejercicio_defecto": "EJ16",
+              "series": 3,
+              "reps_min": 6,
+              "reps_max": 10,
+              "descanso_seg": 150
+            },
+            {
+              "slot": "PECHO_INC",
+              "ejercicio_defecto": "EJ06",
+              "series": 3,
+              "reps_min": 8,
+              "reps_max": 12,
+              "descanso_seg": 120
+            },
+            {
+              "slot": "ESP_VERT",
+              "ejercicio_defecto": "EJ12",
+              "series": 3,
+              "reps_min": 8,
+              "reps_max": 12,
+              "descanso_seg": 120
+            },
+            {
+              "slot": "HOMBRO_LAT",
+              "ejercicio_defecto": "EJ25",
+              "series": 3,
+              "reps_min": 12,
+              "reps_max": 20,
+              "descanso_seg": 90
+            },
+            {
+              "slot": "BIC_AISL",
+              "ejercicio_defecto": "EJ35",
+              "series": 2,
+              "reps_min": 10,
+              "reps_max": 15,
+              "descanso_seg": 90
+            },
+            {
+              "slot": "TRI_AISL",
+              "ejercicio_defecto": "EJ38",
+              "series": 2,
+              "reps_min": 10,
+              "reps_max": 15,
+              "descanso_seg": 90
+            }
+          ]
+        }
+      ]
+    },
+    "5_pplul": {
+      "nombre": "Empuje / Tirón / Pierna + Torso / Pierna",
+      "dias_por_semana": 5,
+      "descripcion": "PPLUL: empuje, tirón y pierna, más torso y pierna. Todos los músculos 2 veces por semana.",
+      "dias": [
+        {
+          "nombre": "Empuje",
+          "grupos": "Pecho · Hombro · Tríceps",
+          "items": [
+            {
+              "slot": "PECHO_HOR",
+              "ejercicio_defecto": "EJ01",
+              "series": 3,
+              "reps_min": 6,
+              "reps_max": 10,
+              "descanso_seg": 180
+            },
+            {
+              "slot": "PECHO_INC",
+              "ejercicio_defecto": "EJ06",
+              "series": 3,
+              "reps_min": 8,
+              "reps_max": 12,
+              "descanso_seg": 150
+            },
+            {
+              "slot": "HOMBRO_PRESS",
+              "ejercicio_defecto": "EJ22",
+              "series": 3,
+              "reps_min": 8,
+              "reps_max": 12,
+              "descanso_seg": 150
+            },
+            {
+              "slot": "PECHO_AISL",
+              "ejercicio_defecto": "EJ09",
+              "series": 2,
+              "reps_min": 10,
+              "reps_max": 15,
+              "descanso_seg": 90
+            },
+            {
+              "slot": "HOMBRO_LAT",
+              "ejercicio_defecto": "EJ25",
+              "series": 3,
+              "reps_min": 12,
+              "reps_max": 20,
+              "descanso_seg": 90
+            },
+            {
+              "slot": "TRI_AISL",
+              "ejercicio_defecto": "EJ38",
+              "series": 2,
+              "reps_min": 10,
+              "reps_max": 15,
+              "descanso_seg": 90
+            },
+            {
+              "slot": "TRI_AISL",
+              "ejercicio_defecto": "EJ39",
+              "series": 2,
+              "reps_min": 10,
+              "reps_max": 15,
+              "descanso_seg": 90
+            }
+          ]
+        },
+        {
+          "nombre": "Tirón",
+          "grupos": "Espalda · Bíceps · Hombro posterior",
+          "items": [
+            {
+              "slot": "ESP_VERT",
+              "ejercicio_defecto": "EJ12",
+              "series": 3,
+              "reps_min": 8,
+              "reps_max": 12,
+              "descanso_seg": 150
+            },
+            {
+              "slot": "ESP_REMO",
+              "ejercicio_defecto": "EJ16",
+              "series": 3,
+              "reps_min": 6,
+              "reps_max": 10,
+              "descanso_seg": 150
+            },
+            {
+              "slot": "ESP_REMO",
+              "ejercicio_defecto": "EJ17",
+              "series": 3,
+              "reps_min": 8,
+              "reps_max": 12,
+              "descanso_seg": 120
+            },
+            {
+              "slot": "HOMBRO_POST",
+              "ejercicio_defecto": "EJ29",
+              "series": 3,
+              "reps_min": 12,
+              "reps_max": 20,
+              "descanso_seg": 90
+            },
+            {
+              "slot": "BIC_AISL",
+              "ejercicio_defecto": "EJ35",
+              "series": 2,
+              "reps_min": 8,
+              "reps_max": 12,
+              "descanso_seg": 90
+            },
+            {
+              "slot": "BIC_AISL",
+              "ejercicio_defecto": "EJ34",
+              "series": 2,
+              "reps_min": 10,
+              "reps_max": 15,
+              "descanso_seg": 90
+            }
+          ]
+        },
+        {
+          "nombre": "Pierna A",
+          "grupos": "Cuádriceps · Isquios · Gemelos · Abdomen",
+          "items": [
+            {
+              "slot": "CUAD_COMP",
+              "ejercicio_defecto": "EJ43",
+              "series": 4,
+              "reps_min": 6,
+              "reps_max": 10,
+              "descanso_seg": 180
+            },
+            {
+              "slot": "CUAD_MAQ",
+              "ejercicio_defecto": "EJ46",
+              "series": 3,
+              "reps_min": 8,
+              "reps_max": 12,
+              "descanso_seg": 150
+            },
+            {
+              "slot": "CUAD_UNI",
+              "ejercicio_defecto": "EJ49",
+              "series": 3,
+              "reps_min": 8,
+              "reps_max": 12,
+              "descanso_seg": 120
+            },
+            {
+              "slot": "CUAD_AISL",
+              "ejercicio_defecto": "EJ51",
+              "series": 3,
+              "reps_min": 10,
+              "reps_max": 15,
+              "descanso_seg": 90
+            },
+            {
+              "slot": "ISQ_CURL",
+              "ejercicio_defecto": "EJ55",
+              "series": 3,
+              "reps_min": 10,
+              "reps_max": 15,
+              "descanso_seg": 90
+            },
+            {
+              "slot": "GEMELO",
+              "ejercicio_defecto": "EJ59",
+              "series": 3,
+              "reps_min": 8,
+              "reps_max": 12,
+              "descanso_seg": 90
+            },
+            {
+              "slot": "CORE",
+              "ejercicio_defecto": "EJ61",
+              "series": 3,
+              "reps_min": 10,
+              "reps_max": 15,
+              "descanso_seg": 60
+            }
+          ]
+        },
+        {
+          "nombre": "Torso",
+          "grupos": "Pecho · Espalda · Hombro · Brazos",
+          "items": [
+            {
+              "slot": "PECHO_HOR",
+              "ejercicio_defecto": "EJ01",
+              "series": 3,
+              "reps_min": 6,
+              "reps_max": 10,
+              "descanso_seg": 180
+            },
+            {
+              "slot": "ESP_VERT",
+              "ejercicio_defecto": "EJ12",
+              "series": 3,
+              "reps_min": 8,
+              "reps_max": 12,
+              "descanso_seg": 150
+            },
+            {
+              "slot": "ESP_REMO",
+              "ejercicio_defecto": "EJ16",
+              "series": 3,
+              "reps_min": 6,
+              "reps_max": 10,
+              "descanso_seg": 150
+            },
+            {
+              "slot": "PECHO_AISL",
+              "ejercicio_defecto": "EJ09",
+              "series": 3,
+              "reps_min": 10,
+              "reps_max": 15,
+              "descanso_seg": 90
+            },
+            {
+              "slot": "HOMBRO_LAT",
+              "ejercicio_defecto": "EJ25",
+              "series": 3,
+              "reps_min": 12,
+              "reps_max": 20,
+              "descanso_seg": 90
+            },
+            {
+              "slot": "BIC_AISL",
+              "ejercicio_defecto": "EJ35",
+              "series": 2,
+              "reps_min": 10,
+              "reps_max": 15,
+              "descanso_seg": 90
+            },
+            {
+              "slot": "TRI_AISL",
+              "ejercicio_defecto": "EJ38",
+              "series": 2,
+              "reps_min": 10,
+              "reps_max": 15,
+              "descanso_seg": 90
+            }
+          ]
+        },
+        {
+          "nombre": "Pierna B",
+          "grupos": "Isquios · Glúteos · Gemelos · Abdomen",
+          "items": [
+            {
+              "slot": "ISQ_BISAGRA",
+              "ejercicio_defecto": "EJ52",
+              "series": 4,
+              "reps_min": 6,
+              "reps_max": 10,
+              "descanso_seg": 180
+            },
+            {
+              "slot": "GLUTEO",
+              "ejercicio_defecto": "EJ57",
+              "series": 3,
+              "reps_min": 8,
+              "reps_max": 12,
+              "descanso_seg": 120
+            },
+            {
+              "slot": "ISQ_CURL",
+              "ejercicio_defecto": "EJ55",
+              "series": 3,
+              "reps_min": 10,
+              "reps_max": 15,
+              "descanso_seg": 90
+            },
+            {
+              "slot": "CUAD_MAQ",
+              "ejercicio_defecto": "EJ46",
+              "series": 3,
+              "reps_min": 10,
+              "reps_max": 15,
+              "descanso_seg": 120
+            },
+            {
+              "slot": "GLUTEO",
+              "ejercicio_defecto": "EJ58",
+              "series": 3,
+              "reps_min": 12,
+              "reps_max": 20,
+              "descanso_seg": 60
+            },
+            {
+              "slot": "GEMELO",
+              "ejercicio_defecto": "EJ60",
+              "series": 3,
+              "reps_min": 10,
+              "reps_max": 15,
+              "descanso_seg": 90
+            },
+            {
+              "slot": "CORE",
+              "ejercicio_defecto": "EJ62",
+              "series": 3,
+              "reps_min": 10,
+              "reps_max": 15,
+              "descanso_seg": 60
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
